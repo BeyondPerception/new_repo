@@ -1,0 +1,1 @@
+This is branch 'a', file 'b/c.txt'
